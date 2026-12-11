@@ -3,7 +3,7 @@
 
 package:
   name: r-network
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 55d956be5b4e0f56931fdf1f44ca66c7f1aaafd2b859a01901c2ff248cec851f
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
